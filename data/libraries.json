@@ -371,6 +371,16 @@
     }
   },
   {
+    "name": "WebCodecs Audio Visualizer Starter",
+    "description": "MIT-licensed JavaScript Web Audio API and WebCodecs library for real-time audio spectrum analysis, Canvas/OffscreenCanvas visualization rendering, and client-side MP4/WebM export with AAC priming delay compensation.",
+    "repository": {
+      "type": "GitHub",
+      "user": "soler-yang",
+      "repo": "webcodecs-audio-visualizer-starter"
+    },
+    "url": "https://audiovisualizeronline.com/"
+  },
+  {
     "name": "WEBMIDI.js",
     "url": "https://webmidijs.org/",
     "description": "WEBMIDI.js makes it easy to interact with MIDI instruments directly from a web browser or from Node.js",
