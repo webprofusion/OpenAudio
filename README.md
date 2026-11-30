@@ -333,6 +333,7 @@ Audio Plugins
 Collections
 -----------
 
+* [Audio Plugin Soko-kun](https://audio-soko-kun.allegromoltov.jp/about?lang=en) — unofficial catalog of open-source audio plugins (VST 3, CLAP, LV2, AU) with checked GitHub release files and an MCP server
 * [Awesome JUCE](https://github.com/sudara/awesome-juce) — list of JUCE libraries, plugins and utilities
 * [Hybrid Multimedia Production Suite](https://github.com/forart/HyMPS) — Collection of open software for a platform-independent advanced audio/video contents production suite
 * [Linux DAW](https://linuxdaw.org/) — list of audio software and plugins, many of which are open-source
@@ -380,6 +381,7 @@ Audio Apps
 | [Hydrogen](http://hydrogen-music.org/) | [hydrogen-music/hydrogen](https://github.com/hydrogen-music/hydrogen) | Drum machine |
 | [JSS-01](https://javascript-software-synthesizer.vercel.app/) | [michaelkolesidis/javascript-software-synthesizer](https://github.com/michaelkolesidis/javascript-software-synthesizer) | JavaScript Software Synthesizer |
 | Kholors | [QuentinFAIDIDE/Kholors](https://github.com/QuentinFAIDIDE/Kholors) | A digital audio workstation without tracks and where you edit samples in the frequency domains directly. See [this demo](https://www.youtube.com/watch?v=TeF4ExiSIbU). |
+| [LibreTracks](https://libretracks.com/) | [otonielpv/LibreTracks](https://github.com/otonielpv/LibreTracks) | Free, open-source multitrack playback app for live performance (backing tracks, click and voice guide). Build setlists, jump between song sections, warp tempo and pitch, route stems to multiple outputs, send MIDI, and control it remotely from a phone or tablet. Runs on Windows, macOS, Linux, Android and iOS. Built with Tauri, Rust and a C++ audio engine. |
 | [LMMS](https://lmms.io/) | [LMMS/lmms](https://github.com/LMMS/lmms) | DAW |
 | [Matchering 2.0](https://pypi.org/project/matchering/) | [sergree/matchering](https://github.com/sergree/matchering) | Open-source web application for automatic reference-based audio mastering. |
 | [Mididash](https://tiagolr.github.io/mididash/) | [tiagolr/mididash](https://github.com/tiagolr/mididash) | Mididash is an open source MIDI routing software with a node-based interface and Lua scripting. A modern take on programs like [MIDI-OX](http://www.midiox.com/). |
