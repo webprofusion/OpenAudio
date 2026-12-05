@@ -129,6 +129,16 @@
     "url": "https://composeyogi.com"
   },
   {
+    "name": "ConcertCutter",
+    "description": "ConcertCutter is an MIT-licensed standalone Windows app for splitting a continuous live WAV recording into songs. It suggests cut points that users can review and adjust before exporting tracks. Audio is processed locally. The current portable executable is unsigned.",
+    "repository": {
+      "type": "GitHub",
+      "user": "LMontalbano",
+      "repo": "ConcertCutter"
+    },
+    "url": "https://lmontalbano.github.io/ConcertCutterWebSite/"
+  },
+  {
     "name": "ConvertWithMoss",
     "description": "Converts multisamples from a source format (WAV, multisample, KMP, wavestate, NKI, SFZ, SoundFont 2) to a different destination format.",
     "repository": {
