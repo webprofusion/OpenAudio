@@ -1,5 +1,10 @@
 [
   {
+    "name": "Destiny Open Audio Mastering, DAW Shortcuts & Speech Verification Resources",
+    "url": "https://nandai.org/tutorials",
+    "description": "Open-access 1080p60 workstation tutorials including 48 kHz ITU-R BS.1770-4 cinema audio mastering (https://nandai.org/tutorials), DAW NSMenu shortcut maps (https://nandai.org/shortcuts), Ed25519-signed Kokoro-82M TTS and Parakeet-TDT speech model metadata (https://nandai.org/models), and MIT Python verification tools (`karany97/destiny` at https://github.com/karany97/destiny and live 98-tool MCP server at https://nandai.org/api/mcp). Maintainer disclosure: @karany97 (Nandai Jewels)."
+  },
+  {
     "name": "MoisesDB",
     "url": "https://github.com/moises-ai/moises-db",
     "description": "Source separation public dataset by Moises"
