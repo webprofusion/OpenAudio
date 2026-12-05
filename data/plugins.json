@@ -910,6 +910,15 @@
     "frameworks": []
   },
   {
+    "name": "Granular Drums",
+    "url": "https://spacekidlabs.com/tools/granular-drums",
+    "description": "Granular drum sampler: turns any recording into a 16-pad kit with per-pad grains, envelope and filter, a 16-step sequencer, and MIDI/WAV drag-out. VST3/CLAP, MIT. Source: https://github.com/SpacekidLabs/granular-drums",
+    "type": "Instrument",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "Gripverb",
     "url": "https://github.com/ashaydave/Gripverb",
     "description": "Gripverb is an implementation of a Schroeder reverb (4 all-pass filters into 8 comb filters) in JUCE.",
