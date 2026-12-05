@@ -364,6 +364,7 @@ Audio Apps
 | [ChucK](https://chuck.stanford.edu/) | [ccrma/chuck](https://github.com/ccrma/chuck) | Strongly-timed, Concurrent, and On-the-fly Music Programming Language |
 | [Coincident Spectra](https://github.com/bgins/coincident-spectra) | [bgins/coincident-spectra](https://github.com/bgins/coincident-spectra) | A spectral-microtuning additive synthesizer |
 | [ComposeYogi](https://composeyogi.com) | [AppsYogi-com/ComposeYogi](https://github.com/AppsYogi-com/ComposeYogi) | The open-source Ableton-style music composer for the web |
+| [ConcertCutter](https://lmontalbano.github.io/ConcertCutterWebSite/) | [LMontalbano/ConcertCutter](https://github.com/LMontalbano/ConcertCutter) | ConcertCutter is an MIT-licensed standalone Windows app for splitting a continuous live WAV recording into songs. It suggests cut points that users can review and adjust before exporting tracks. Audio is processed locally. The current portable executable is unsigned. |
 | [ConvertWithMoss](https://www.mossgrabers.de/Software/ConvertWithMoss/ConvertWithMoss.html) | [git-moss/ConvertWithMoss](https://github.com/git-moss/ConvertWithMoss) | Converts multisamples from a source format (WAV, multisample, KMP, wavestate, NKI, SFZ, SoundFont 2) to a different destination format. |
 | [Device](https://devicedaw.github.io/) | [devicedaw/device](https://github.com/devicedaw/device) | Free, open-source DAW for macOS, Windows and Linux. Record audio, piano roll, mixer and automation, hosts AU, VST3 and CLAP plugins, 44 built-in instruments and effects, and AI apps that support MCP can read and edit the open project. Pre-alpha. |
 | [DJAP (DJ Audio Processor)](https://hhaken.nl/djap/) | [hghaken/DJAP](https://github.com/hghaken/DJAP) | Free, open-source Windows application for DJs that keeps every track at a consistent target loudness (LUFS / EBU R 128): two independent stereo decks (ASIO / WASAPI / DirectSound / MME) with leveller, compressor, multiband and true-peak limiter, EQ and analysis meters. Also ships as a VST3 plugin. GPL-3.0. |
@@ -462,6 +463,7 @@ Software Development Libraries & APIs
 | WDL-OL | [olilarkin/wdl-ol](https://github.com/olilarkin/wdl-ol) | Simple-to-use C++ framework for developing cross-platform audio plugins (superseded by iPlug 2) |
 | [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) | [WebAudio/web-audio-api](https://github.com/WebAudio/web-audio-api) | The Web Audio API provides a powerful and versatile system for controlling audio on the Web, allowing developers to choose audio sources, add effects to audio, create audio visualizations, apply spatial effects (such as panning) and much more. |
 | [WebAudioModules](https://www.webaudiomodules.com) | [webaudiomodules/](https://github.com/webaudiomodules/) | WAM (WebAudioModules) — synthesizers and audio effects processors for web browsers |
+| [WebCodecs Audio Visualizer Starter](https://audiovisualizeronline.com/) | [soler-yang/webcodecs-audio-visualizer-starter](https://github.com/soler-yang/webcodecs-audio-visualizer-starter) | MIT-licensed JavaScript Web Audio API and WebCodecs library for real-time audio spectrum analysis, Canvas/OffscreenCanvas visualization rendering, and client-side MP4/WebM export with AAC priming delay compensation. |
 | [WEBMIDI.js](https://webmidijs.org/) | [djipco/webmidi](https://github.com/djipco/webmidi) | WEBMIDI.js makes it easy to interact with MIDI instruments directly from a web browser or from Node.js |
 
 Code Samples
@@ -474,6 +476,7 @@ Code Samples
 Open Data Resources
 -------------------
 
+* [Destiny Open Audio Mastering, DAW Shortcuts & Speech Verification Resources](https://nandai.org/tutorials) — Open-access 1080p60 workstation tutorials including 48 kHz ITU-R BS.1770-4 cinema audio mastering (https://nandai.org/tutorials), DAW NSMenu shortcut maps (https://nandai.org/shortcuts), Ed25519-signed Kokoro-82M TTS and Parakeet-TDT speech model metadata (https://nandai.org/models), and MIT Python verification tools (`karany97/destiny` at https://github.com/karany97/destiny and live 98-tool MCP server at https://nandai.org/api/mcp). Maintainer disclosure: @karany97 (Nandai Jewels).
 * [MoisesDB](https://github.com/moises-ai/moises-db) — Source separation public dataset by Moises
 * [OpenAIR](https://www.openair.hosted.york.ac.uk/) — the Open Acoustic Impulse Response Library (Convolution Reverb Impulse Responses to recreate reverb character of space and equipment/recordings)
 * [SpeakerEject Surround Sound Test Files](https://speakereject.com/surround-sound-test/) — Original 5.1 and 7.1 reference files for validating channel routing, with spoken channel IDs and tone-only WAVs. Licensed CC BY 4.0.
