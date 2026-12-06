@@ -724,6 +724,15 @@
     ]
   },
   {
+    "name": "Dubli",
+    "url": "https://dubli.app/",
+    "description": "Free, open-source real-time monophonic voice-to-MIDI utility. Alpha releases provide VST3 for Windows x64 and Apple Silicon macOS, AU for Apple Silicon macOS, and a standalone app. AGPL-3.0. Source: https://github.com/Livvux/dubli",
+    "type": "Misc",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "Element",
     "url": "https://github.com/kushview/Element",
     "description": "Advanced Audio Plugin Host",
