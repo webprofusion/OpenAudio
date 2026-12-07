@@ -52,6 +52,7 @@ Audio Plugins
 | [Beatrice 2](https://github.com/prj-beatrice/beatrice-vst) | [Beatrice 2](https://prj-beatrice.com/) is free, lightweight, and ultra-low latency real-time voice quality conversion VST3 plugin. | Effect | N/A |
 | [Bespoke](https://github.com/awwbees/BespokeSynth) | Node-based modular synth with live coding | Instrument | JUCE |
 | [BinAural VST](https://github.com/twoz/binaural-vst) | Mono-to-stereo plugin that positions sound in a 3D space using Head-Related Transfer Functions | Effect | JUCE |
+| [BIRD](https://spacekidlabs.com/tools/bird) | Physical modelling synth: eight exciters (plucks, bows, grains, dust…) striking two coupled bodies (string, tube, plate, membrane, bell, crystal). MTS-ESP tuning, VST3/CLAP, GPL-3.0. Source: https://github.com/SpacekidLabs/bird-synth | Instrument | NIH-Plug |
 | [BiRR](https://github.com/odoare/BiRR) | BiRR (and her ambisonic sister AmbiRR) are room simulators that accurately emulate the sound produced by two monophonic and omnidirectionnal sources perceived by a listener in a rectangular (2D) or parallelepipedic (3D) room. The dimensions (x,y,z) of the room can be adjusted, as well as the source and listener positions. The generated stereo output can simulate different microphone positions (XY, MS, with different angles), or a binaural receiver. | Effect | JUCE |
 | [BitrotX Crush](https://bradan.ca/projects/bitrotx.html) | A plugin that reduces the sample rate of audio (i.e., a bitcrusher). | Effect | DPF |
 | [BitrotX Repeat](https://bradan.ca/projects/bitrotx.html) | A plugin that repeatedly replays the last beat upon activation. | Effect | DPF |
@@ -111,6 +112,7 @@ Audio Plugins
 | [Drummock](https://github.com/ameyakakade/drummock) | Drum sampler plugin with retro pitch shifting and hard clipper. Just drag and drop to load samples and start playing. | Instrument | JUCE |
 | [DSP4Guitar](https://github.com/GizzZmo/DSP4Guitar) | A professional-grade, multi-effect VST3/AU plugin built with the JUCE framework, wrapped in a full cyberpunk / Matrix-terminal aesthetic | Effect | JUCE |
 | [DtBlkFx](https://codeberg.org/skullzy/DtBlkFx) | DtBlkFx is a Fast-Fourier-Transform (FFT) based VST plug-in | Effect | VSTGUI |
+| [Dubli](https://dubli.app/) | Free, open-source real-time monophonic voice-to-MIDI utility. Alpha releases provide VST3 for Windows x64 and Apple Silicon macOS, AU for Apple Silicon macOS, and a standalone app. AGPL-3.0. Source: https://github.com/Livvux/dubli | Misc | JUCE |
 | [Element](https://github.com/kushview/Element) | Advanced Audio Plugin Host | Misc | JUCE |
 | [EP-MK1](https://github.com/MikeMorenoDSP/EP-MK1) | EP-MK1 is a real-time physical model of an Electric Piano built using Pure Data and Camomile. | Instrument | N/A |
 | [Eurorack](https://github.com/VCVRack/AudibleInstruments) | Diverse set of physical modeling sources, organic processors, wavetable oscillators, waveshapers, granular synths, and utility modules | Misc | N/A |
@@ -132,7 +134,9 @@ Audio Plugins
 | [GamepadMidi](https://github.com/Tronhjem/GamepadMidiVST) | Reads gamepad and joystick input via SDL3 and outputs MIDI CC messages. Each button, axis, and hat on the connected controller gets its own row in the UI where you can configure the target CC number and the output value range (min/max within 0–127). | Misc | JUCE |
 | [Gammou](https://github.com/aliefhooghe/Gammou) | Gammou is a polyphonic modular sound synthesizer that be run as VST or standalone on Linux and Windows. | Instrument | N/A |
 | [GATE-12](https://github.com/tiagolr/gate12) | GATE-12 is a cross-platform envelope generator for gate/volume control inspired by plugins like GrossBeat and ShaperBox. It is the second version of [GATE-1](https://github.com/tiagolr/gate1) rebuilt from scratch using the JUCE framework. | Effect | JUCE |
+| [GENDY](https://spacekidlabs.com/tools/gendy) | Synth after Xenakis's dynamic stochastic synthesis: a band-limited random-walk breakpoint oscillator, plus a second oscillator for FM/PM/phase distortion. MTS-ESP tuning, VST3/CLAP, GPL-3.0. Source: https://github.com/SpacekidLabs/gendy | Instrument | NIH-Plug |
 | [Grace](https://github.com/s-oram/Grace) | [Grace](http://onesmallclue.com/plugin/grace/) is Sampler VST Plugin for Windows | Instrument | N/A |
+| [Granular Drums](https://spacekidlabs.com/tools/granular-drums) | Granular drum sampler: turns any recording into a 16-pad kit with per-pad grains, envelope and filter, a 16-step sequencer, and MIDI/WAV drag-out. VST3/CLAP, MIT. Source: https://github.com/SpacekidLabs/granular-drums | Instrument | JUCE |
 | [Gripverb](https://github.com/ashaydave/Gripverb) | Gripverb is an implementation of a Schroeder reverb (4 all-pass filters into 8 comb filters) in JUCE. | Effect | JUCE |
 | [Grisey](https://github.com/ZhiyuAlexZhang/Grisey) | Free, open-source metering suite: LUFS loudness (EBU R 128), true peak, spectrum, spectrogram and goniometer in one window | Effect | JUCE |
 | [GroovOliou](https://github.com/oliou/GroovOliou) | Simple drum sample player that easily browses a long list of samples. | Instrument | JUCE |
