@@ -912,6 +912,15 @@
     ]
   },
   {
+    "name": "GENDY",
+    "url": "https://spacekidlabs.com/tools/gendy",
+    "description": "Synth after Xenakis's dynamic stochastic synthesis: a band-limited random-walk breakpoint oscillator, plus a second oscillator for FM/PM/phase distortion. MTS-ESP tuning, VST3/CLAP, GPL-3.0. Source: https://github.com/SpacekidLabs/gendy",
+    "type": "Instrument",
+    "frameworks": [
+      "NIH-Plug"
+    ]
+  },
+  {
     "name": "Grace",
     "url": "https://github.com/s-oram/Grace",
     "description": "[Grace](http://onesmallclue.com/plugin/grace/) is Sampler VST Plugin for Windows",
