@@ -630,6 +630,16 @@
     }
   },
   {
+    "name": "Synkopa",
+    "description": "Free, open-source DAW for Windows, Linux and macOS built with Rust. Features a pattern-based workflow, piano roll, mixer, audio recording, built-in instruments and effects, curated sounds and VST3 support.",
+    "repository": {
+      "type": "GitHub",
+      "user": "miskibin",
+      "repo": "synkopa"
+    },
+    "url": "https://miskibin.github.io/synkopa/"
+  },
+  {
     "name": "VCV Rack",
     "url": "https://vcvrack.com/",
     "description": "Modular synth",
