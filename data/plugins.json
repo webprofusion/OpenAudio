@@ -176,6 +176,15 @@
     "frameworks": []
   },
   {
+    "name": "Badoom",
+    "url": "https://github.com/termez19/badoom",
+    "description": "Kick drum synth for macOS (VST3, CLAP, Standalone): pitch and volume envelopes you draw, saturation, clipper, filter and snapshots.",
+    "type": "Instrument",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "BeatCrafter",
     "url": "https://github.com/innermost47/beatcrafter",
     "description": "Intelligent MIDI Drum Pattern Generator VST3 - Proof of Concept",
