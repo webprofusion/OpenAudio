@@ -562,6 +562,15 @@
     }
   },
   {
+    "name": "SonicRoute",
+    "description": "免费开源的 Windows 按应用音频路由工具。请归入 Audio Apps（应用）一节，而非插件表。",
+    "repository": {
+      "type": "GitHub",
+      "user": "kunkunkunQoQ",
+      "repo": "SonicRoute"
+    }
+  },
+  {
     "name": "SonoBus",
     "description": "SonoBus is an easy to use application for streaming high-quality, low-latency peer-to-peer audio between devices over the internet or a local network.",
     "repository": {
