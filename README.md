@@ -45,6 +45,7 @@ Audio Plugins
 | [Argotlunar](https://github.com/mourednik/argotlunar) | Real-time delay-line granulator | Effect | JUCE |
 | [Audible Planets](https://github.com/gregrecco67/AudiblePlanets) | An expressive, quasi-Ptolemaic semi-modular synthesizer | Instrument | JUCE |
 | [Audio Effects](https://github.com/juandagilc/Audio-Effects) | Plugins implemented from the explanations in the book “Audio Effects: Theory, Implementation and Application” | Effect | JUCE |
+| [Audio2MIDI](https://github.com/awesomeAE/audio2midi) | Local audio-to-MIDI transcription for recordings and full mixes, with per-instrument MIDI export. macOS VST3 and AU plugin built with JUCE. Plugin source: AGPL-3.0. Requires a separate download of MuScriptor model weights (CC BY-NC 4.0, non-commercial). | Misc | JUCE |
 | [Autokit](https://github.com/Hornfisk/autokit) | A sample-based drum machine plugin that scans your library, classifies oneshots by type (kick, snare, hihat, etc.) using spectral analysis, and plots them on an interactive 2D map. Assign samples to pads, sequence with a Digitakt-style step sequencer, and randomize kits with dice. | Instrument | NIH-Plug |
 | [Automatic Double Tracking](https://github.com/SpotlightKid/adt) | [Automatic double tracking](https://en.wikipedia.org/wiki/Automatic_double_tracking) (not only) for vocals. | Effect | DPF |
 | [Axiom](https://github.com/monadgroup/axiom) | Axiom is an extremely flexible node-based realtime audio synthesizer. It was originally designed for size-constrained environments such as PC intros in the demoscene, but is entirely open source and is becoming an excellent free tool for any musician. | Instrument | N/A |
@@ -419,6 +420,7 @@ Audio Apps
 | Strauss | [Noahdw/Strauss](https://github.com/Noahdw/Strauss) | Strauss is a Digital Audio Workstation / Notation software that attempts to create a more efficient workflow for the modern composer |
 | [StudioRack](https://studiorack.github.io/studiorack-site/) | [studiorack/studiorack-app](https://github.com/studiorack/studiorack-app) | Audio plugin manager |
 | [SuperCollider](https://supercollider.github.io/) | [supercollider/supercollider](https://github.com/supercollider/supercollider) | SuperCollider is a platform for audio synthesis and algorithmic composition, used by musicians, artists, and researchers working with sound. |
+| [Synkopa](https://miskibin.github.io/synkopa/) | [miskibin/synkopa](https://github.com/miskibin/synkopa) | Free, open-source DAW for Windows, Linux and macOS built with Rust. Features a pattern-based workflow, piano roll, mixer, audio recording, built-in instruments and effects, curated sounds and VST3 support. |
 | [VCV Rack](https://vcvrack.com/) | [VCVRack/Rack](https://github.com/VCVRack/Rack) | Modular synth |
 | VocalShaper | [Do-sth-sharp/VocalShaper](https://github.com/Do-sth-sharp/VocalShaper) | A JUCE-based Open Source DAW. This DAW is lightweight and can meet most daily usage needs. |
 | yabridge | [robbert-vdh/yabridge](https://github.com/robbert-vdh/yabridge) | Linux bridge for Windows VSTs |
