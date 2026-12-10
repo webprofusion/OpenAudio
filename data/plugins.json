@@ -142,6 +142,15 @@
     ]
   },
   {
+    "name": "Audio2MIDI",
+    "url": "https://github.com/awesomeAE/audio2midi",
+    "description": "Local audio-to-MIDI transcription for recordings and full mixes, with per-instrument MIDI export. macOS VST3 and AU plugin built with JUCE. Plugin source: AGPL-3.0. Requires a separate download of MuScriptor model weights (CC BY-NC 4.0, non-commercial).",
+    "type": "Misc",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "Autokit",
     "url": "https://github.com/Hornfisk/autokit",
     "description": "A sample-based drum machine plugin that scans your library, classifies oneshots by type (kick, snare, hihat, etc.) using spectral analysis, and plots them on an interactive 2D map. Assign samples to pads, sequence with a Digitakt-style step sequencer, and randomize kits with dice.",
