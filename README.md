@@ -49,6 +49,7 @@ Audio Plugins
 | [Autokit](https://github.com/Hornfisk/autokit) | A sample-based drum machine plugin that scans your library, classifies oneshots by type (kick, snare, hihat, etc.) using spectral analysis, and plots them on an interactive 2D map. Assign samples to pads, sequence with a Digitakt-style step sequencer, and randomize kits with dice. | Instrument | NIH-Plug |
 | [Automatic Double Tracking](https://github.com/SpotlightKid/adt) | [Automatic double tracking](https://en.wikipedia.org/wiki/Automatic_double_tracking) (not only) for vocals. | Effect | DPF |
 | [Axiom](https://github.com/monadgroup/axiom) | Axiom is an extremely flexible node-based realtime audio synthesizer. It was originally designed for size-constrained environments such as PC intros in the demoscene, but is entirely open source and is becoming an excellent free tool for any musician. | Instrument | N/A |
+| [Badoom](https://github.com/termez19/badoom) | Kick drum synth for macOS (VST3, CLAP, Standalone): pitch and volume envelopes you draw, saturation, clipper, filter and snapshots. | Instrument | JUCE |
 | [BeatCrafter](https://github.com/innermost47/beatcrafter) | Intelligent MIDI Drum Pattern Generator VST3 - Proof of Concept | Effect | JUCE |
 | [Beatrice 2](https://github.com/prj-beatrice/beatrice-vst) | [Beatrice 2](https://prj-beatrice.com/) is free, lightweight, and ultra-low latency real-time voice quality conversion VST3 plugin. | Effect | N/A |
 | [Bespoke](https://github.com/awwbees/BespokeSynth) | Node-based modular synth with live coding | Instrument | JUCE |
