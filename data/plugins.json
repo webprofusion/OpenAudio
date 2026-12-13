@@ -1800,6 +1800,13 @@
     "frameworks": []
   },
   {
+    "name": "Radio Reviver",
+    "url": "https://github.com/SnowCat6/radio-ker-o-sin",
+    "description": "Broadcast-restoration effect that reproduces the station processing chain of Radio KER-O-SIN: valve-like warmth, wow and flutter, noise and crackle restoration, compressor and limiter, drawn as a retro receiver panel. VST3, AUv2 and a standalone app on macOS 26+ (Apple Silicon); VST3 and a standalone app on Windows 10/11 x64. Self-contained (no installer, system libraries only), DSP written in Rust, Apache-2.0. Alpha quality, actively developed.",
+    "type": "Effect",
+    "frameworks": []
+  },
+  {
     "name": "Ratatouille",
     "url": "https://github.com/brummer10/Ratatouille.lv2",
     "description": "Ratatouille is a Neural Model loader and mixer",
