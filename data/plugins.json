@@ -800,6 +800,15 @@
     ]
   },
   {
+    "name": "FAX",
+    "url": "https://spacekidlabs.com/tools/fax",
+    "description": "Fax line effect: turns your sound into a 1-bit black-and-white picture, sends it down a simulated fax or phone line as real fax tones, prints it on thermal paper and plays back what printed. Dither, Resolution, Line noise, Dropouts, Skew and Paper feed, stereo, 14 presets. VST3/CLAP/AU, GPL-3.0. Source: https://github.com/SpacekidLabs/fax",
+    "type": "Effect",
+    "frameworks": [
+      "NIH-Plug"
+    ]
+  },
+  {
     "name": "Feral",
     "url": "https://github.com/jmcgill-public/feral",
     "description": "Free dirt pedal dedicated to Jimothy",
