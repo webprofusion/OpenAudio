@@ -36,6 +36,7 @@ Audio Plugins
 | [Aeolus](https://github.com/Archie3d/aeolus_plugin) | Pipe organ emulator using additive synthesis as a VST, AU, or CLAP plugin (or a stand-alone executable) | Instrument | JUCE |
 | [air](https://github.com/Planetary-Records/air-synth) | Free, open-source Windows VST3 rack synthesizer with effects, drum sampling and editable MIDI patterns. Early alpha; expect bugs. Manual use works offline. Optional GPT features require a compatible paid ChatGPT subscription. Feedback and contributions welcome. | Instrument | JUCE |
 | [Airwindows](https://github.com/airwindows/airwindows) | Various small and experimental effect plugins | Instrument | N/A |
+| [ALIAS](https://spacekidlabs.com/tools/alias) | Aliasing synth: saw harmonics fold back at a virtual sample rate that moves with an envelope, LFO, velocity and mod wheel. Fixed or Tracked rate, tilt, stereo spread, low-pass filter, Poly/Mono/Legato. MTS-ESP tuning, 12 presets, VST3/CLAP/AU, GPL-3.0. Source: https://github.com/SpacekidLabs/alias | Instrument | NIH-Plug |
 | [Ambience](https://github.com/OTODESK4193/Ambience1.0.1) | Ambience is a high-quality, open-source algorithmic reverb VST3 plugin built on a 16-channel Feedback Delay Network (FDN) architecture. | Effect | JUCE |
 | [ampli-Fe](https://github.com/antonok-edm/ampli-Fe) | Cross-platform VST2 plugin written in Rust | Misc | Rust VST |
 | [amsynth](https://github.com/amsynth/amsynth) | Analog-modelling (virtual analog) synthesizer | Instrument | GTK |
@@ -120,6 +121,7 @@ Audio Plugins
 | [Eurorack](https://github.com/VCVRack/AudibleInstruments) | Diverse set of physical modeling sources, organic processors, wavetable oscillators, waveshapers, granular synths, and utility modules | Misc | N/A |
 | [Farbrausch V2 Synthesizer System, Revived](https://github.com/EZForever/Viruz2) | Fork of the original V2 codebase, including libv2, synth plugins and more, all with x64 support. | Instrument | N/A |
 | [FaustSynth](https://github.com/ZhiyuAlexZhang/FaustSynth) | Monophonic synthesizer built with the Faust programming language | Instrument | Faust, JUCE |
+| [FAX](https://spacekidlabs.com/tools/fax) | Fax line effect: turns your sound into a 1-bit black-and-white picture, sends it down a simulated fax or phone line as real fax tones, prints it on thermal paper and plays back what printed. Dither, Resolution, Line noise, Dropouts, Skew and Paper feed, stereo, 14 presets. VST3/CLAP/AU, GPL-3.0. Source: https://github.com/SpacekidLabs/fax | Effect | NIH-Plug |
 | [Feral](https://github.com/jmcgill-public/feral) | Free dirt pedal dedicated to Jimothy | Effect | JUCE |
 | [FILT-R](https://github.com/tiagolr/filtr) | FILT-R is a cross-platform filter modulator based on plugins like ShaperBox and FilterShaper. It is the second version of [FLTR-1 JSFX](https://github.com/tiagolr/tilr_jsfx?tab=readme-ov-file) | Effect | JUCE |
 | [Fire](https://github.com/jerryuhoo/Fire) | This is a multi-band distortion plugin [『Fire』](https://www.bluewingsmusic.com/fire.html). | Effect | JUCE |
