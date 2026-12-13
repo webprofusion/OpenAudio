@@ -1985,6 +1985,15 @@
     "frameworks": []
   },
   {
+    "name": "SauceEQ",
+    "url": "https://github.com/OpenSauce/SauceEQ",
+    "description": "Zero-latency parametric EQ (CLAP, VST3) for Linux, Windows and macOS: up to 24 bands, dynamic bands with an external sidechain, and a pre / post spectrum analyzer. Written in Rust.",
+    "type": "Effect",
+    "frameworks": [
+      "NIH-Plug"
+    ]
+  },
+  {
     "name": "Schrammel OJD",
     "url": "https://github.com/JanosGit/Schrammel_OJD",
     "description": "Model of a modern classic guitar distortion pedal",
