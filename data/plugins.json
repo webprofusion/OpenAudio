@@ -2074,6 +2074,15 @@
     ]
   },
   {
+    "name": "SKUNK",
+    "url": "https://mackie1985.github.io/SKUNK/",
+    "description": "Guitar and bass amp simulator built from circuit physics: 18 amps, 29 pedals, cabinets with mic placement, NAM loader (VST3/AU/AAX/Standalone)",
+    "type": "Effect",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "SmartGuitarAmp",
     "url": "https://github.com/GuitarML/SmartGuitarAmp",
     "description": "Guitar amplifier-style plugin, that uses machine learning for emulating real world hardware",
