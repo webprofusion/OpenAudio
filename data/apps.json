@@ -228,6 +228,16 @@
     "url": "https://www.disuye.com/ffab"
   },
   {
+    "name": "FireVoice",
+    "description": "Offline desktop voice studio: text to speech, voice cloning, dictation, dubbing and sound effects. Windows, macOS and Linux.",
+    "repository": {
+      "type": "GitHub",
+      "user": "fabwaseem",
+      "repo": "firevoice"
+    },
+    "url": "https://firevoice.fabwaseem.com"
+  },
+  {
     "name": "FlexASIO",
     "description": "Universal ASIO driver for Windows",
     "repository": {
