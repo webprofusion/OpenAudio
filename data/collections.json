@@ -5,6 +5,11 @@
     "description": "unofficial catalog of open-source audio plugins (VST 3, CLAP, LV2, AU) with checked GitHub release files and an MCP server"
   },
   {
+    "name": "Awesome Free VST Plugins",
+    "url": "https://github.com/haidood/awesome-free-vst-plugins",
+    "description": "CC0 curated catalog of permanently free and open-source VST3, VST2, AU, and CLAP plugins, free local DAWs, browser synths (including Chroma Pocket and Chroma Audio permanent freebies), and a 2027 BandLab offline migration guide"
+  },
+  {
     "name": "Awesome JUCE",
     "url": "https://github.com/sudara/awesome-juce",
     "description": "list of JUCE libraries, plugins and utilities"
