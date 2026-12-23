@@ -219,6 +219,15 @@
     ]
   },
   {
+    "name": "Biltroy Scope",
+    "url": "https://github.com/kevin-jenkins/biltroy-scope",
+    "description": "Free analyzer that shows what a plugin or chain does to your audio: frequency and phase response, distortion, aliasing, compression, stereo width and null testing, with plain-language readings. Insert one instance before and one after. VST3 and AAX on Windows; VST3, AU and AAX on macOS. AGPL-3.0.",
+    "type": "Effect",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "BinAural VST",
     "url": "https://github.com/twoz/binaural-vst",
     "description": "Mono-to-stereo plugin that positions sound in a 3D space using Head-Related Transfer Functions",
