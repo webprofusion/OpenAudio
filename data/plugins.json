@@ -966,6 +966,15 @@
     ]
   },
   {
+    "name": "GlueMaid Lite",
+    "url": "https://github.com/GareBear99/GlueMaid",
+    "description": "Free, open-source (MIT), zero-latency macro bus glue compressor for macOS, Windows and Linux — Smart Glue pattern adaptation, CRUSH parallel compression, exact Range cap, program-dependent dual release. VST3/AU/Standalone. 1.0.0 Alpha pre-release; macOS ad-hoc signed, Windows/Linux unsigned. Downloads: https://garebear99.github.io/GlueMaid/",
+    "type": "Effect",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "Grace",
     "url": "https://github.com/s-oram/Grace",
     "description": "[Grace](http://onesmallclue.com/plugin/grace/) is Sampler VST Plugin for Windows",
