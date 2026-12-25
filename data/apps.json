@@ -522,6 +522,16 @@
     "url": "https://github.com/wasteddesign/ReBuzz"
   },
   {
+    "name": "Rusty",
+    "description": "Free, open-source digital audio workstation for Linux, written in Rust. Arrangement and Session views, audio and MIDI recording, drum rack and built-in instruments. GPL-3.0-or-later. AI-assisted development preview; source builds documented, no released beta. Listing suggested by the maintainer’s AI assistant on his behalf.",
+    "repository": {
+      "type": "GitHub",
+      "user": "TheGoldiestGoldy",
+      "repo": "Rusty"
+    },
+    "url": "https://thegoldiestgoldy.github.io/Rusty/"
+  },
+  {
     "name": "SampleScanner",
     "url": "https://github.com/psobot/SampleScanner",
     "description": "Tool for auto-sampling hardware instruments",
