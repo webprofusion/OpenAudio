@@ -2146,6 +2146,15 @@
     ]
   },
   {
+    "name": "SpaceMaid",
+    "url": "https://garebear99.github.io/SpaceMaid/",
+    "description": "Free, open-source (MIT), zero-latency spatial reverb effects plugin for macOS (universal binary, VST3/AU/Standalone), built with JUCE. Currently v1.0.1-alpha pre-release, macOS only in this alpha, ad-hoc signed and not notarized. Source: https://github.com/GareBear99/SpaceMaid — Release: https://github.com/GareBear99/SpaceMaid/releases/tag/v1.0.1-alpha — Walkthrough: https://youtu.be/_0l0M6CPSNs",
+    "type": "Effect",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "SPARTA",
     "url": "https://github.com/leomccormack/SPARTA",
     "description": "Spatial audio focused plug-in suite (Ambisonics encoders/decoders, 3-D panners/spatialisers, etc.)",
