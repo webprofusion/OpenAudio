@@ -2265,6 +2265,13 @@
     ]
   },
   {
+    "name": "SuperDuper DSP",
+    "url": "https://github.com/fortunto2/superduper-dsp",
+    "description": "Suite of 37 plugins written in Rust: 30 effects (EQ, compressor, multiband, limiter, reverb, delay, vocoder, pitch, resonance suppressor, denoiser, Neural Amp Modeler player and others) and 7 instruments (wavetable synth, jaw harp model, drum machine, sampler, SFZ piano and others). CLAP and VST3 on macOS (Apple Silicon), Windows and Linux, AU on macOS. An AI agent can read and set parameters over a local MCP server. MIT.",
+    "type": "Effect",
+    "frameworks": []
+  },
+  {
     "name": "SuperSpread",
     "url": "https://github.com/lkjbdsp/lkjb-plugins/tree/master/SuperSpread",
     "description": "SuperSpread uses multiple pitch shifters to spread a signal thus allowing supersawing any input it is given.",
