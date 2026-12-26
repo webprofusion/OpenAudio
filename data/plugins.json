@@ -2092,6 +2092,15 @@
     ]
   },
   {
+    "name": "Smelter",
+    "url": "https://github.com/itsdpraven/smelter",
+    "description": "Wavetable, analogue and grain synthesizer with a struck-metal layer, two filters, nine effects and a tape-stop for drops. An AI assistant can turn the knobs and measure the result over MCP; Smelter works without one. VST3 for Windows and Mac, MIT. Early version, written mostly with Claude.",
+    "type": "Instrument",
+    "frameworks": [
+      "NIH-Plug"
+    ]
+  },
+  {
     "name": "SMPLComp",
     "url": "https://github.com/p-hlp/SMPLComp",
     "description": "A simple audio compressor plugin created with [JUCE](https://juce.com/)",
