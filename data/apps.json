@@ -355,6 +355,16 @@
     "url": "https://pypi.org/project/matchering/"
   },
   {
+    "name": "MicDrop",
+    "description": "Stream Windows 11 audio over Wi-Fi to up to four Android phones or iPhones, each with its own headphones and volume. Send a phone microphone back to OBS or a voice chat app using a separate virtual audio cable. The desktop host and developer builds are free. The mobile store apps are one-time purchases.",
+    "repository": {
+      "type": "GitHub",
+      "user": "maskarauder",
+      "repo": "MicDrop"
+    },
+    "url": "https://maskarauder.com/micdrop/"
+  },
+  {
     "name": "Mididash",
     "description": "Mididash is an open source MIDI routing software with a node-based interface and Lua scripting. A modern take on programs like [MIDI-OX](http://www.midiox.com/).",
     "repository": {
