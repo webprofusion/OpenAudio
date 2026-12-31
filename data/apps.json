@@ -89,6 +89,16 @@
     }
   },
   {
+    "name": "Calco",
+    "url": "https://leofdezzz.github.io/calco/",
+    "description": "Free MIT-licensed web app that uses Demucs to separate the guitar from a song locally in the browser, then compares it with Neural Amp Modeler captures to suggest an amp, cabinet, EQ and settings.",
+    "repository": {
+      "type": "GitHub",
+      "user": "leofdezzz",
+      "repo": "calco"
+    }
+  },
+  {
     "name": "Carla",
     "url": "https://kx.studio/Applications:Carla",
     "description": "GNU/Linux Plugin Host",
