@@ -1686,6 +1686,15 @@
     ]
   },
   {
+    "name": "PianoPulse",
+    "url": "https://gianluigiantonelli.eu/pianopulse.html",
+    "description": "Free, open-source physical-modelling instrument based on Karplus–Strong synthesis. Eight virtual string voices are excited by built-in or custom audio impulses, with adjustable decay, filtering and alternative tunings. Licensed AGPL-3.0-or-later.",
+    "type": "Instrument",
+    "frameworks": [
+      "JUCE"
+    ]
+  },
+  {
     "name": "PitchedDelay",
     "url": "https://github.com/lkjbdsp/lkjb-plugins/tree/master/PitchedDelay",
     "description": "PitchedDelay is a delay that allows the pitching the delayed signal. This can be done within or outside the feedback loop.",
